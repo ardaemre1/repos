@@ -1,0 +1,9 @@
+# zorunlu
+sentence-transformers
+faiss-cpu
+gradio
+pdfplumber
+
+# llm - ikisinden birini sec
+anthropic      # claude icin: sk-ant-...
+openai         # gpt icin:    sk-...
